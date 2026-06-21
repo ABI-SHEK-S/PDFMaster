@@ -160,7 +160,7 @@ def select3():
 
 root.geometry('420x300')
 option = IntVar()
-root.title("PDF Converter v 1.0")
+root.title("PDFMaster v1.0")
 
 
 x=Radiobutton(root, bg='#ffffff',text="Convert",variable=option,value=1, command=select1,padx = 30,pady=50).grid(column=0, row=0)
@@ -221,6 +221,6 @@ merge_button.grid(row=2, column=1)
 #change_style()
 
 root.mainloop()
-print('Task Compleated')
+print('Task Completed')
 
 
